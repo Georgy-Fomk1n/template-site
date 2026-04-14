@@ -1,0 +1,94 @@
+/* ============================================
+   ДОПОЛНИТЕЛЬНЫЕ СТИЛИ
+   ============================================ */
+
+/* Общие стили */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Стили для карточек */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Стили для навигации */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Стили для таблиц */
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+}
+
+/* Стили для кнопок в таблицах */
+.table .btn-sm {
+    padding: 0.25rem 0.4rem;
+    font-size: 0.875rem;
+}
+
+/* Стили для пагинации */
+.pagination {
+    margin-bottom: 0;
+}
+
+/* Стили для форм */
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Стили для загрузки файлов */
+input[type="file"] {
+    padding: 0.375rem 0.75rem;
+}
+
+/* Стили для уведомлений */
+.alert {
+    margin-bottom: 1rem;
+}
+
+/* Адаптивность изображений */
+.img-thumbnail {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Стили для подвала */
+footer {
+    margin-top: auto;
+}
+
+/* Анимация для кнопок */
+.btn {
+    transition: all 0.2s ease;
+}
+
+/* Стили для бейджей */
+.badge {
+    font-size: 0.85em;
+}
+
+/* Стили для dropdown */
+.dropdown-menu {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Стили для breadcrumb */
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 1rem;
+}
